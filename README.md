@@ -1,4 +1,4 @@
-\tgo# Hi everyone, I'm an os-dev in the world! 👋
+## Hi everyone, I'm an os-dev in the world! 👋
 
 <br>
 
